@@ -1,4 +1,4 @@
-## Oiii eu sou o Gabriel Cardoso, web designer e criador visual audiovisual! 🎨✨
+##   Sou o Gabriel Cardoso, web designer e criador visual audiovisual! 🎨✨
 
 Apaixonado por design e desenvolvimento, transformando ideias em experiências digitais incríveis.
 
